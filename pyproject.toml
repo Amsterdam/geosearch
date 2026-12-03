@@ -10,7 +10,7 @@ license = "EUPL-1.2"
 requires-python = ">=3.14"
 dependencies = [
     "adrf>=0.1.14",
-    "amsterdam-schema-tools>=9.14.7",
+    "amsterdam-schema-tools>=9.8.0",
     "azure-identity>=1.27.0",
     "azure-monitor-opentelemetry>=1.8.12",
     "datapunt-authorization-django>=2.0.2",
