@@ -4,7 +4,7 @@ Flask-Cors==6.0.5
 itsdangerous==2.2.0
 Jinja2==3.1.6
 MarkupSafe==3.0.4
-packaging==26.3
+packaging==26.4
 psycopg2-binary==2.9.13
 pyparsing==3.3.3
 python-dateutil==2.9.0.post0
@@ -12,7 +12,7 @@ requests==2.34.2
 sentry-sdk==2.73.0
 six==1.17.0
 Werkzeug==3.1.9
-jwcrypto==1.6.1
+jwcrypto==1.6.2
 pytest==9.2.0
 PyYAML==6.0.4
 python-string-utils==1.0.0
