@@ -10,7 +10,7 @@ license = "EUPL-1.2"
 requires-python = ">=3.14"
 dependencies = [
     "adrf>=0.1.14",
-    "amsterdam-schema-tools>=9.8.0",
+    "amsterdam-schema-tools>=9.14.8",
     "azure-identity>=1.27.0",
     "azure-monitor-opentelemetry>=1.8.12",
     "datapunt-authorization-django>=2.0.2",
@@ -21,7 +21,7 @@ dependencies = [
     "gunicorn>=25.1.0",
     "psycopg>=3.3.3",
     "python-json-logger>=4.2.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
     "whitenoise>=6.12.0",
 ]
 
@@ -37,8 +37,8 @@ dev = [
     "pytest-cov>=7.0.0",
     "pytest-asyncio>=1.5.0",
     "pytest-django>=4.14.0",
-    "ruff>=0.17.5",
-    "ty>=0.0.104",
+    "ruff>=0.17.6",
+    "ty>=0.0.114",
 ]
 
 [build-system]
