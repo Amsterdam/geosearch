@@ -18,7 +18,7 @@ wheels = [
 
 [[package]]
 name = "amsterdam-schema-tools"
-version = "9.14.7"
+version = "9.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -43,9 +43,9 @@ dependencies = [
     { name = "sqlalchemy" },
     { name = "sqlparse" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/89/cd/d416d83aae5a93bc0b6589b4cb6c6084c594a2fec3524dcf9ce1510f8f8e/amsterdam_schema_tools-9.14.7.tar.gz", hash = "sha256:2a52ee25e4f3de2c131e7ae4f80946a828abab0aecc1db67032f26d04bca9be6", size = 144995, upload-time = "2026-11-10T15:08:22.946Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/59/b4/95b70782ecd0414f45dd90f783e2169559e1665a6abbd111e489ad6a245a/amsterdam_schema_tools-9.8.0.tar.gz", hash = "sha256:dfab7538a95c3216a01f073eda6426298e2a84d49dc0229a6a4ea4276a3b92ce", size = 179247, upload-time = "2026-05-26T12:46:07.316Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ec/43/56479dcdd94310501f4230697f1af61b6ed21ace8f38e3a392cfbfd1357f/amsterdam_schema_tools-9.14.7-py3-none-any.whl", hash = "sha256:1116d9582fa691b214c2c03f034e09bcd429c7e8f79c99a3a79594aa32e9201e", size = 185206, upload-time = "2026-11-10T15:08:21.534Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/88/4a024276e69438668cf91fcf8a8eb4c93fd31c53c60879c8a169f290c146/amsterdam_schema_tools-9.8.0-py3-none-any.whl", hash = "sha256:3c4db0f797ab9c2494e74dd0d39df383585c1ae93d6e971e9464b457d33d4fee", size = 189870, upload-time = "2026-05-26T12:46:05.404Z" },
 ]
 
 [[package]]
@@ -685,7 +685,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "adrf", specifier = ">=0.1.14" },
-    { name = "amsterdam-schema-tools", specifier = ">=9.14.7" },
+    { name = "amsterdam-schema-tools", specifier = ">=9.8.0" },
     { name = "azure-identity", specifier = ">=1.27.0" },
     { name = "azure-monitor-opentelemetry", specifier = ">=1.8.12" },
     { name = "datapunt-authorization-django", specifier = ">=2.0.2" },
