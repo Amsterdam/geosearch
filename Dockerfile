@@ -42,7 +42,7 @@ ENV DJANGO_SETTINGS_MODULE=geosearch.settings \
 
 RUN uv run src/manage.py collectstatic --noinput
 ENV PATH="/app/.venv/bin:$PATH"
-
+ENTRYPOINT []
 EXPOSE 8000
-USER geosearch
-CMD ["uwsgi"]
+
+CMD ["uv", "run", "uwsgi"]
