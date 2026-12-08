@@ -22,6 +22,7 @@ dependencies = [
     "psycopg>=3.3.3",
     "python-json-logger>=4.2.0",
     "uvicorn>=0.55.0",
+    "uwsgi>=2.0.31",
     "whitenoise>=6.12.0",
 ]
 

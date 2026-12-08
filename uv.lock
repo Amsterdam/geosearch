@@ -806,6 +806,7 @@ dependencies = [
     { name = "psycopg" },
     { name = "python-json-logger" },
     { name = "uvicorn" },
+    { name = "uwsgi" },
     { name = "whitenoise" },
 ]
 
@@ -840,6 +841,7 @@ requires-dist = [
     { name = "psycopg", specifier = ">=3.3.3" },
     { name = "python-json-logger", specifier = ">=4.2.0" },
     { name = "uvicorn", specifier = ">=0.55.0" },
+    { name = "uwsgi", specifier = ">=2.0.31" },
     { name = "whitenoise", specifier = ">=6.12.0" },
 ]
 
@@ -2292,6 +2294,12 @@ sdist = { url = "https://files.pythonhosted.org/packages/b5/ed/e5edf642fd8ce51f4
 wheels = [
     { url = "https://files.pythonhosted.org/packages/89/03/e02c59c64b5e225d7a277e10586ac3e60ddb3c9ee839ce201313520d914a/uvicorn-0.56.0-py3-none-any.whl", hash = "sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d", size = 88595, upload-time = "2026-12-07T13:56:51.747Z" },
 ]
+
+[[package]]
+name = "uwsgi"
+version = "2.0.31"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/9f/49/2f57640e889ba509fd1fae10cccec1b58972a07c2724486efba94c5ea448/uwsgi-2.0.31.tar.gz", hash = "sha256:e8f8b350ccc106ff93a65247b9136f529c14bf96b936ac5b264c6ff9d0c76257", size = 822796, upload-time = "2025-10-11T19:17:28.794Z" }
 
 [[package]]
 name = "virtualenv"
