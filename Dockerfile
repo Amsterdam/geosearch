@@ -41,6 +41,7 @@ ENV DJANGO_SETTINGS_MODULE=geosearch.settings \
     UWSGI_MASTER=1
 
 RUN uv run src/manage.py collectstatic --noinput
+ENV PATH="/app/.venv/bin:$PATH"
 
 EXPOSE 8000
 USER geosearch
