@@ -54,6 +54,9 @@ a valid postgreSQL user token.
 
 ## Container setup
 
+Compose exposes the API on host port `8055` and PostgreSQL on `5455`.
+Connections between containers continue to use ports `8000` and `5432`.
+
 Local development can be done using docker. 
 The application requires the `datasets_` tables
 created by dso-api. 
@@ -68,7 +71,7 @@ created by dso-api.
     `docker-compose up web`
 
 3) Query the app
-   `http://localhost:8022/?datasets=bag/gebieden&lat=52.3533513854879&lon=4.83714013585293&_fields=type&radius=100`
+   `http://localhost:8055/?datasets=bag/gebieden&lat=52.3533513854879&lon=4.83714013585293&_fields=type&radius=100`
 
 4) Take the testsuite for a spin:
 
