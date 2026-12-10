@@ -128,7 +128,7 @@ else:
     DATABASES: dict[str, Any] = {
         "default": env.db_url(
             "DATABASE_URL",
-            default="postgres://postgres:insecure@localhost:5415/dataservices",
+            default="postgres://postgres:insecure@localhost:5460/dataservices",
             engine="django.contrib.gis.db.backends.postgis",
         ),
     }
