@@ -1,6 +1,6 @@
 services:
   web:
     ports:
-      - "8060:8000"
-      - "8061:5678"
+      - "8055:8000"
+      - "8056:5678"
     command: ["/bin/bash", "-c", "python -m debugpy --wait-for-client --listen 0.0.0.0:5678 uvicorn geosearch.asgi:application --host 0.0.0.0 --reload"]

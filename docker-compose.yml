@@ -11,7 +11,7 @@ services:
       retries: 5
       start_period: 20s
     ports:
-      - "5460:5432"
+      - "5455:5432"
     environment:
       POSTGRES_DB: dataservices
       POSTGRES_USER: postgres
@@ -21,7 +21,7 @@ services:
     build:
       context: .
     ports:
-      - "8060:8000"
+      - "8055:8000"
     links:
       - database
     depends_on:
