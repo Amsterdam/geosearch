@@ -17,7 +17,8 @@ Run docker compose:
 docker compose up --watch
 ```
 
-Navigate to `localhost:8097/pulse`.
+Navigate to `localhost:8060/pulse`. PostgreSQL is available on host port `5460`.
+The debug Compose override exposes debugpy on host port `8061`.
 
 ## Using Local Python
 
@@ -30,7 +31,7 @@ make install  # installs all packages and pre-commit hooks.
 Start the Django application:
 
 ```shell
-uv run uvicorn geosearch.asgi:application --host 0.0.0.0 --port 8097
+uv run uvicorn geosearch.asgi:application --host 0.0.0.0 --port 8060
 ```
 
 # Developer Notes
